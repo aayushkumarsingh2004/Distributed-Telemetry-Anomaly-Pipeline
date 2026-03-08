@@ -1,0 +1,9 @@
+# Node modules and package lock
+node_modules/
+package-lock.json
+
+# Python cache
+__pycache__/
+
+# Log files
+*.log
